@@ -1,0 +1,2 @@
+hay que modificar el algoritmo para numeros entre los limites, ya que los elementos de ese rango no estan siendo evaluados correctamente debido al tamanio. Otra opcion es investigar los
+bit operators (ver bit manipulation (chap o) - learncpp)
