@@ -3,10 +3,14 @@ void setup() {
   pinMode(13, OUTPUT);
 }
 
+void testLight (int pin){
+  digitalWrite(pin,HIGH);
+  delay(1000);
+  digitalWrite(pin,LOW);
+  delay(1000);
+}
+
 void loop() {
   // put your main code here, to run repeatedly:
-  digitalWrite(13,HIGH);
-  delay(1000);
-  digitalWrite(13,LOW);
-  delay(1000);
+  testLight(13);
 }
